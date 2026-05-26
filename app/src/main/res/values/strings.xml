@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Commerce</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+</resources>
